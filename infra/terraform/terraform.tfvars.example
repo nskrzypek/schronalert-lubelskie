@@ -1,0 +1,8 @@
+project_id = "your-gcp-project-id"
+region     = "europe-central2"
+# image   = "europe-central2-docker.pkg.dev/your-gcp-project-id/schronalert/schronalert:v1"
+use_vertex_ai                = true
+create_gemini_api_key_secret = false
+enable_cloud_sql             = true
+enable_cloud_dlp             = true
+allow_unauthenticated        = false

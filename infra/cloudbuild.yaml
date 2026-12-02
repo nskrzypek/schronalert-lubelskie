@@ -1,0 +1,28 @@
+# Cloud Build: test -> eval -> build -> push -> deploy (no secrets in the build).
+# gcloud builds submit --config infra/cloudbuild.yaml --substitutions=_REGION=europe-central2
+steps:
+  - id: test
+    name: python:3.12-slim
+    entrypoint: bash
+    env: ["SCHRONALERT_MODEL_BACKEND=mock", "SESSION_DB_URL=memory://", "MEMORY_BACKEND=in_memory"]
+    args: ["-c", "pip install -q -r requirements-dev.txt && pytest -q && python -m evals.run_eval"]
+  - id: build
+    name: gcr.io/cloud-builders/docker
+    args: ["build", "-t", "${_REGION}-docker.pkg.dev/$PROJECT_ID/schronalert/schronalert:$SHORT_SHA", "."]
+  - id: push
+    name: gcr.io/cloud-builders/docker
+    args: ["push", "${_REGION}-docker.pkg.dev/$PROJECT_ID/schronalert/schronalert:$SHORT_SHA"]
+  - id: deploy
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - schronalert
+      - --image=${_REGION}-docker.pkg.dev/$PROJECT_ID/schronalert/schronalert:$SHORT_SHA
+      - --region=${_REGION}
+      - --service-account=schronalert-agent@$PROJECT_ID.iam.gserviceaccount.com
+substitutions:
+  _REGION: europe-central2
+options:
+  logging: CLOUD_LOGGING_ONLY

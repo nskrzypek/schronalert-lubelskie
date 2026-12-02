@@ -1,0 +1,64 @@
+{
+  "source": "Lista kontrolna PLECAK EWAKUACYJNY (gov.pl / Poradnik Bezpieczeństwa) + https://www.gov.pl/web/poradnikbezpieczenstwa",
+  "water_liters_per_person_per_day": 3.0,
+  "water_liters_per_dog_per_day": 1.0,
+  "water_liters_per_cat_per_day": 0.3,
+  "infant_extra_water_liters_per_day": 1.0,
+  "kcal_per_day": {"adult": 2200, "senior": 1900, "child": 1600, "infant": 800},
+  "food_kg_per_person_per_day": 0.6,
+  "pet_food_kg_per_day": {"dog": 0.4, "cat": 0.08},
+  "base_gear_kg_per_carrier": 4.0,
+  "max_recommended_load_kg": {"adult": 12.0, "senior": 7.0},
+  "checklist": [
+    {"no": 1, "item_pl": "Radio na baterie + zapasowe baterie", "item_en": "Battery radio + spare batteries", "category": "communication", "priority": "essential", "per": "household"},
+    {"no": 2, "item_pl": "Latarka + zapasowe baterie", "item_en": "Torch + spare batteries", "category": "light", "priority": "essential", "per": "person"},
+    {"no": 3, "item_pl": "Najpotrzebniejsze dokumenty (w wodoszczelnym etui)", "item_en": "Essential documents (in a waterproof pouch)", "category": "documents", "priority": "essential", "per": "household"},
+    {"no": 4, "item_pl": "Zapalniczka / zapałki", "item_en": "Lighter / matches", "category": "tools", "priority": "recommended", "per": "household"},
+    {"no": 5, "item_pl": "Maski oddechowe / ochronne", "item_en": "Respiratory / protective masks", "category": "protection", "priority": "essential", "per": "person"},
+    {"no": 6, "item_pl": "Mapa (papierowa, okolicy i województwa lubelskiego)", "item_en": "Paper map (local area and Lubelskie)", "category": "navigation", "priority": "recommended", "per": "household"},
+    {"no": 7, "item_pl": "Otwieracz do puszek", "item_en": "Can opener", "category": "food", "priority": "essential", "per": "household"},
+    {"no": 8, "item_pl": "Posiłki (żywność długoterminowa, gotowa do spożycia)", "item_en": "Meals (long-life, ready-to-eat food)", "category": "food", "priority": "essential", "per": "person"},
+    {"no": 9, "item_pl": "Kompas", "item_en": "Compass", "category": "navigation", "priority": "recommended", "per": "household"},
+    {"no": 10, "item_pl": "Nóż", "item_en": "Knife", "category": "tools", "priority": "recommended", "per": "household"},
+    {"no": 11, "item_pl": "Ołówek i notes (z listą ważnych numerów telefonów)", "item_en": "Pencil and notebook (with important phone numbers)", "category": "communication", "priority": "recommended", "per": "household"},
+    {"no": 12, "item_pl": "Komplet sztućców", "item_en": "Cutlery set", "category": "food", "priority": "recommended", "per": "person"},
+    {"no": 13, "item_pl": "Kurtka przeciwdeszczowa", "item_en": "Rain jacket", "category": "clothing", "priority": "essential", "per": "person"},
+    {"no": 14, "item_pl": "Apteczka pierwszej pomocy", "item_en": "First-aid kit", "category": "health", "priority": "essential", "per": "household"},
+    {"no": 15, "item_pl": "Śpiwór lub koc (folia NRC)", "item_en": "Sleeping bag or blanket (emergency foil blanket)", "category": "shelter", "priority": "essential", "per": "person"},
+    {"no": 16, "item_pl": "Worki na śmieci", "item_en": "Rubbish bags", "category": "hygiene", "priority": "recommended", "per": "household"},
+    {"no": 17, "item_pl": "Ubranie na zmianę (bielizna, skarpety, ciepła warstwa)", "item_en": "Change of clothes (underwear, socks, warm layer)", "category": "clothing", "priority": "essential", "per": "person"},
+    {"no": 18, "item_pl": "Mydło i żel do dezynfekcji", "item_en": "Soap and hand sanitiser", "category": "hygiene", "priority": "essential", "per": "household"},
+    {"no": 19, "item_pl": "Narzędzie wielofunkcyjne", "item_en": "Multi-tool", "category": "tools", "priority": "recommended", "per": "household"},
+    {"no": 20, "item_pl": "Kombinerki i łom", "item_en": "Pliers and crowbar", "category": "tools", "priority": "optional", "per": "household"},
+    {"no": 21, "item_pl": "Gotówka w niewielkich nominałach", "item_en": "Cash in small denominations", "category": "documents", "priority": "essential", "per": "household"},
+    {"no": 22, "item_pl": "Butelka filtrująca z nowym filtrem", "item_en": "Filter bottle with a new filter", "category": "water", "priority": "essential", "per": "person"},
+    {"no": 23, "item_pl": "Gumy i sznurki", "item_en": "Elastic bands and cord", "category": "tools", "priority": "optional", "per": "household"},
+    {"no": 24, "item_pl": "Powerbank i ładowarka do telefonu", "item_en": "Power bank and phone charger", "category": "communication", "priority": "essential", "per": "household"},
+    {"no": 25, "item_pl": "Gwizdek (do sygnalizowania położenia)", "item_en": "Whistle (to signal your location)", "category": "communication", "priority": "recommended", "per": "person"},
+    {"no": 26, "item_pl": "Przyjmowane leki na min. 7 dni + kopia recept, zapasowe okulary", "item_en": "Regular medicines for at least 7 days + prescription copies, spare glasses", "category": "health", "priority": "essential", "per": "household"}
+  ],
+  "documents": [
+    {"item_pl": "Dowód osobisty / paszport każdej osoby", "item_en": "ID card / passport of each person"},
+    {"item_pl": "Odpisy aktów urodzenia dzieci, legitymacje szkolne", "item_en": "Children's birth certificates, school IDs"},
+    {"item_pl": "Prawo jazdy i dowód rejestracyjny pojazdu", "item_en": "Driving licence and vehicle registration"},
+    {"item_pl": "Dokumentacja medyczna, karta szczepień, lista przyjmowanych leków i alergii", "item_en": "Medical records, vaccination card, list of medicines and allergies"},
+    {"item_pl": "Polisy ubezpieczeniowe, akt własności / umowa najmu mieszkania", "item_en": "Insurance policies, property deed / tenancy agreement"},
+    {"item_pl": "Kopie dokumentów (papierowe i zaszyfrowane cyfrowe) w wodoszczelnym etui", "item_en": "Copies of documents (paper and encrypted digital) in a waterproof pouch"},
+    {"item_pl": "Lista kontaktów do bliskich i ustalone miejsce spotkania rodziny", "item_en": "Contact list of relatives and an agreed family meeting point"}
+  ],
+  "infant_items": [
+    {"item_pl": "Mleko modyfikowane / jedzenie dla niemowląt", "item_en": "Infant formula / baby food"},
+    {"item_pl": "Pieluchy (min. 8 na dobę) i chusteczki nawilżane", "item_en": "Nappies (at least 8 per day) and wet wipes"},
+    {"item_pl": "Butelka, smoczek, nosidełko", "item_en": "Bottle, dummy, baby carrier"}
+  ],
+  "pet_items": [
+    {"item_pl": "Karma i miski dla zwierząt", "item_en": "Pet food and bowls"},
+    {"item_pl": "Smycz, kaganiec, transporter", "item_en": "Lead, muzzle, carrier"},
+    {"item_pl": "Książeczka zdrowia / paszport zwierzęcia z aktualnymi szczepieniami", "item_en": "Pet health book / passport with current vaccinations"}
+  ],
+  "mobility_items": [
+    {"item_pl": "Zapasowe baterie / ładowarka do wózka lub aparatów słuchowych", "item_en": "Spare batteries / charger for wheelchair or hearing aids"},
+    {"item_pl": "Plan dotarcia do budowli ochronnej dostępnej dla osób z niepełnosprawnościami", "item_en": "Plan to reach a wheelchair-accessible protective structure"},
+    {"item_pl": "Kontakt do osoby wspierającej / sąsiada", "item_en": "Contact to a support person / neighbour"}
+  ]
+}

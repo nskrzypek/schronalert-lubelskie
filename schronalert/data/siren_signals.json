@@ -1,0 +1,134 @@
+{
+  "legal_basis": [
+    "Rozporządzenie Rady Ministrów z dnia 7 stycznia 2013 r. w sprawie systemów wykrywania skażeń i właściwości organów w tych sprawach (Dz.U. 2013 poz. 96), załącznik nr 1 – rodzaje alarmów i komunikatów ostrzegawczych oraz sposoby ich ogłaszania",
+    "Ustawa z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej"
+  ],
+  "official_channels": [
+    "Alert RCB (SMS od Rządowego Centrum Bezpieczeństwa)",
+    "Aplikacja Regionalny System Ostrzegania (RSO)",
+    "Polskie Radio / Radio Lublin oraz telewizja publiczna",
+    "Komunikaty Urzędu Wojewódzkiego w Lublinie i urzędu gminy",
+    "https://www.gov.pl/web/poradnikbezpieczenstwa"
+  ],
+  "signals": {
+    "alarm_announcement": {
+      "name_pl": "Ogłoszenie alarmu",
+      "name_en": "Alarm announcement (warning)",
+      "acoustic_signal_pl": "Dźwięk modulowany (wznoszący się i opadający) syreny, trwający 3 minuty.",
+      "acoustic_signal_en": "Modulated (rising and falling, wavering) siren tone lasting 3 minutes.",
+      "duration_minutes": 3,
+      "media_message_pl": "Uwaga! Uwaga! Ogłaszam alarm (podaje się rodzaj alarmu, np. o zagrożeniu z powietrza lub o skażeniach) dla … (obszar). Komunikat powtarza się trzykrotnie.",
+      "media_message_en": "Attention! Attention! I announce an alarm (type of alarm is given) for … (area). The message is repeated three times.",
+      "meaning_pl": "Bezpośrednie zagrożenie dla ludności na wskazanym obszarze. Należy niezwłocznie podjąć działania ochronne.",
+      "meaning_en": "Immediate threat to the population in the indicated area. Take protective action without delay.",
+      "immediate_actions_pl": [
+        "Zachowaj spokój i natychmiast udaj się do najbliższej budowli ochronnej: schronu (S), ukrycia (U) lub Miejsca Doraźnego Schronienia (MDS).",
+        "Zabierz plecak ewakuacyjny, dokumenty, leki i telefon; pomóż dzieciom, osobom starszym i z niepełnosprawnościami.",
+        "Jeśli nie zdążysz dotrzeć do budowli ochronnej – schroń się w pomieszczeniu bez okien, najlepiej oddzielonym co najmniej dwiema ścianami od zewnątrz (zasada dwóch ścian), z dala od szyb.",
+        "Przed wyjściem z domu, jeśli to bezpieczne: zakręć gaz i wodę, wyłącz zbędne urządzenia elektryczne, zamknij okna.",
+        "Słuchaj komunikatów Alert RCB, aplikacji RSO, Polskiego Radia lub Radia Lublin i stosuj się do poleceń służb (Państwowa Straż Pożarna, Policja, służby Ochrony Ludności).",
+        "Nie używaj windy. Nie blokuj telefonu 112 pytaniami informacyjnymi – dzwoń tylko w sytuacji zagrożenia życia lub zdrowia."
+      ],
+      "immediate_actions_en": [
+        "Stay calm and go immediately to the nearest protective structure: shelter (S), hideout (U) or Temporary Shelter Place (MDS).",
+        "Take your go-bag, documents, medicines and phone; help children, elderly people and people with disabilities.",
+        "If you cannot reach a protective structure in time, shelter in a windowless room separated from the outside by at least two walls (two-wall rule), away from glass.",
+        "Before leaving, if safe: turn off gas and water, switch off unnecessary electrical devices, close windows.",
+        "Follow Alert RCB, the RSO app, Polish Radio or Radio Lublin and the instructions of emergency services (State Fire Service, Police, civil protection services).",
+        "Do not use lifts. Do not call 112 for general information – call only when life or health is at risk."
+      ]
+    },
+    "alarm_cancellation": {
+      "name_pl": "Odwołanie alarmu",
+      "name_en": "Alarm cancellation (all-clear)",
+      "acoustic_signal_pl": "Dźwięk ciągły (jednostajny) syreny, trwający 3 minuty.",
+      "acoustic_signal_en": "Continuous (steady, constant pitch) siren tone lasting 3 minutes.",
+      "duration_minutes": 3,
+      "media_message_pl": "Uwaga! Uwaga! Odwołuję alarm (podaje się rodzaj alarmu) dla … (obszar). Komunikat powtarza się trzykrotnie.",
+      "media_message_en": "Attention! Attention! I cancel the alarm (type of alarm is given) for … (area). The message is repeated three times.",
+      "meaning_pl": "Bezpośrednie zagrożenie minęło. Można opuścić budowlę ochronną, zachowując ostrożność.",
+      "meaning_en": "The immediate threat has passed. You may leave the protective structure carefully.",
+      "immediate_actions_pl": [
+        "Opuszczaj budowlę ochronną spokojnie, zgodnie z poleceniami obsługi i służb.",
+        "Sprawdź, czy ty i bliscy jesteście bezpieczni; w razie obrażeń lub zagrożenia życia dzwoń 112.",
+        "Nie dotykaj uszkodzonych instalacji, przewodów elektrycznych ani nieznanych przedmiotów – zgłoś je służbom.",
+        "Przed ponownym włączeniem gazu i prądu sprawdź, czy instalacje nie są uszkodzone; czując gaz – nie włączaj światła, wyjdź i dzwoń 112.",
+        "Nadal śledź komunikaty Alert RCB, RSO i Radia Lublin – alarm może zostać ogłoszony ponownie.",
+        "Uzupełnij zużyte zapasy w plecaku ewakuacyjnym (woda, jedzenie, leki, baterie)."
+      ],
+      "immediate_actions_en": [
+        "Leave the protective structure calmly, following staff and emergency services instructions.",
+        "Check that you and your family are safe; call 112 if anyone is injured or life is at risk.",
+        "Do not touch damaged installations, power lines or unknown objects – report them to the services.",
+        "Before turning gas and electricity back on, check installations for damage; if you smell gas, do not switch on lights, leave and call 112.",
+        "Keep following Alert RCB, RSO and Radio Lublin – an alarm may be announced again.",
+        "Restock your go-bag (water, food, medicines, batteries)."
+      ]
+    },
+    "contamination_warning": {
+      "name_pl": "Uprzedzenie o zagrożeniu skażeniami (komunikat ostrzegawczy)",
+      "name_en": "Advance warning of contamination hazard (warning message)",
+      "acoustic_signal_pl": "Brak sygnału syreny – komunikat przekazywany przez środki masowego przekazu, Alert RCB i RSO.",
+      "acoustic_signal_en": "No siren signal – the message is broadcast via mass media, Alert RCB and RSO.",
+      "duration_minutes": 0,
+      "media_message_pl": "Uwaga! Uwaga! Osoby znajdujące się na terenie … około godz. … może nastąpić skażenie … (rodzaj skażenia) w kierunku … Komunikat powtarza się trzykrotnie.",
+      "media_message_en": "Attention! Attention! People in the area of … at approx. … a contamination (type) may occur in the direction of … The message is repeated three times.",
+      "meaning_pl": "Możliwe skażenie (np. chemiczne po awarii przemysłowej) w ciągu najbliższego czasu.",
+      "meaning_en": "Possible contamination (e.g. chemical, after an industrial accident) in the near future.",
+      "immediate_actions_pl": [
+        "Pozostań w budynku lub wejdź do najbliższego budynku; zamknij okna i drzwi, wyłącz wentylację i klimatyzację.",
+        "Uszczelnij szczeliny okien i drzwi (taśma, mokre ręczniki); przygotuj maseczki lub zwilżone tkaniny do ochrony dróg oddechowych.",
+        "Zabezpiecz wodę i żywność w szczelnych pojemnikach.",
+        "Słuchaj komunikatów i bądź gotów do ewakuacji zgodnie z poleceniami Państwowej Straży Pożarnej.",
+        "W razie duszności, pieczenia oczu lub złego samopoczucia – dzwoń 112."
+      ],
+      "immediate_actions_en": [
+        "Stay inside or enter the nearest building; close windows and doors, switch off ventilation and air conditioning.",
+        "Seal gaps around windows and doors (tape, wet towels); prepare masks or wet cloths to protect airways.",
+        "Store water and food in sealed containers.",
+        "Follow announcements and be ready to evacuate as instructed by the State Fire Service.",
+        "If you experience shortness of breath, burning eyes or feel unwell – call 112."
+      ]
+    },
+    "warning_cancellation": {
+      "name_pl": "Odwołanie uprzedzenia o zagrożeniu skażeniami",
+      "name_en": "Cancellation of the contamination warning",
+      "acoustic_signal_pl": "Brak sygnału syreny – komunikat w mediach, Alert RCB i RSO.",
+      "acoustic_signal_en": "No siren signal – message via media, Alert RCB and RSO.",
+      "duration_minutes": 0,
+      "media_message_pl": "Uwaga! Uwaga! Odwołuję uprzedzenie o zagrożeniu skażeniem … (rodzaj) dla … (obszar).",
+      "media_message_en": "Attention! Attention! I cancel the contamination warning … (type) for … (area).",
+      "meaning_pl": "Zagrożenie skażeniem minęło.",
+      "meaning_en": "The contamination hazard has passed.",
+      "immediate_actions_pl": [
+        "Przewietrz pomieszczenia i zdejmij uszczelnienia.",
+        "Stosuj się do zaleceń służb dotyczących wody pitnej i żywności.",
+        "W razie niepokojących objawów zdrowotnych skontaktuj się z lekarzem; w stanie zagrożenia życia dzwoń 112."
+      ],
+      "immediate_actions_en": [
+        "Ventilate rooms and remove seals.",
+        "Follow the services' guidance on drinking water and food.",
+        "Consult a doctor if you have worrying symptoms; call 112 if life is at risk."
+      ]
+    },
+    "siren_test": {
+      "name_pl": "Próbne uruchomienie syren",
+      "name_en": "Siren test",
+      "acoustic_signal_pl": "Krótkie uruchomienie syren zapowiedziane wcześniej przez urząd gminy lub wojewodę.",
+      "acoustic_signal_en": "Short siren activation announced in advance by the municipality or the voivode.",
+      "duration_minutes": 0,
+      "media_message_pl": "Test syren jest zawsze zapowiadany w lokalnych komunikatach.",
+      "media_message_en": "Siren tests are always announced in local communications.",
+      "meaning_pl": "Sprawdzenie sprawności systemu ostrzegania. Nie wymaga działań.",
+      "meaning_en": "Check of the warning system. No action required.",
+      "immediate_actions_pl": [
+        "Upewnij się w oficjalnym źródle (urząd gminy, RSO), że test był zapowiedziany.",
+        "Jeśli nie znajdziesz zapowiedzi testu – traktuj sygnał jak prawdziwy i postępuj zgodnie z jego rodzajem."
+      ],
+      "immediate_actions_en": [
+        "Confirm in an official source (municipality, RSO) that the test was announced.",
+        "If you cannot find an announcement – treat the signal as real and act according to its type."
+      ]
+    }
+  }
+}
