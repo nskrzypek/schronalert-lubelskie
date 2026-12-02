@@ -5,7 +5,7 @@
 > explains siren signals, plans a 72-hour go-bag and – above all – recognises life-threatening
 > situations and tells people to **call 112 immediately**.
 
-[![CI](https://github.com/OWNER/schronalert-lubelskie/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![CI](https://github.com/nskrzypek/schronalert-lubelskie/actions/workflows/ci.yml/badge.svg)](https://github.com/nskrzypek/schronalert-lubelskie/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.12-blue) ![ADK](https://img.shields.io/badge/google--adk-2.15-4285F4)
 ![Tests](https://img.shields.io/badge/tests-offline%20%2F%20no%20secrets-success)
 
@@ -83,7 +83,7 @@ More detail: [docs/architecture.md](docs/architecture.md).
 ## 4. Quick start
 
 ```bash
-git clone https://github.com/OWNER/schronalert-lubelskie.git && cd schronalert-lubelskie
+git clone https://github.com/nskrzypek/schronalert-lubelskie.git && cd schronalert-lubelskie
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
 
